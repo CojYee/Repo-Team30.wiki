@@ -1,10 +1,10 @@
 **PRAK01**
 
-https://github.com/CojYee/Repo-Team30/blob/master/Assignment%201%20-%20PRAK01.jpeg
+![](https://github.com/CojYee/Repo-Team30/blob/master/Assignment%201%20-%20PRAK01.jpeg)
 
 **PRAK02**
 
-https://github.com/CojYee/Repo-Team30/blob/master/Assignment%201%20-PRAK02.PNG
+![](https://github.com/CojYee/Repo-Team30/blob/master/Assignment%201%20-PRAK02.PNG)
 
 **Video Presentation** : https://www.youtube.com/watch?v=_YBXe6ilp2s&feature=youtu.be
 
